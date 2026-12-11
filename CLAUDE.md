@@ -4,7 +4,7 @@ Guidance for Claude Code (and anyone else) working on this repo.
 
 ## Project
 
-**Trade Winds** is the owner's own real-time trading game. It's inspired by a half-remembered flash game from their school days about East India trading: a map of ports, one ship sailing between them in real time, buy/sell prices that fluctuate, and ship upgrades. It's an original game in that style with its own ports, goods and art (all drawn in code). It runs locally on Windows by opening `index.html`; it isn't hosted anywhere. The player is an adult. There's no win state; the fun is watching the fortune grow.
+**Trade Winds** is the owner's own real-time trading game. It's inspired by a half-remembered flash game from their school days about East India trading: a map of ports, one ship sailing between them in real time, buy/sell prices that fluctuate, and ship upgrades. It's an original game in that style with its own ports, goods and art (all drawn in code). It runs locally on Windows by opening `index.html`, and is also hosted on GitHub Pages at https://marbam.github.io/tradewinds/ (served from `main`, so pushing updates it). The player is an adult. There's no win state; the fun is watching the fortune grow.
 
 ## Running and testing
 
