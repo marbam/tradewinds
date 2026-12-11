@@ -4,7 +4,9 @@ A real-time merchant trading game in plain HTML and JavaScript. It's 1700, and y
 
 ## Play
 
-Double-click `index.html`. No server, build step or install. The game saves itself in the browser (localStorage).
+**Play online at [marbam.github.io/tradewinds](https://marbam.github.io/tradewinds/).**
+
+Or double-click `index.html` to play locally. No server, build step or install. The game saves itself in the browser (localStorage), separately for the online and local copies.
 
 | Control | Action |
 | --- | --- |
