@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Trade Winds</title>
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><path d='M16 3v20M16 4c7 3 9 9 8 15H16M15 6c-5 3-7 8-6 13h6' fill='%23fbf5e6' stroke='%232a170a' stroke-width='1.5'/><path d='M4 23h24l-4 6H8z' fill='%235a3517'/></svg>">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header class="top">
+        <div class="brand">Trade Winds</div>
+        <div id="stats" class="stats"></div>
+        <div id="clock" class="clock"></div>
+    </header>
+    <main class="layout">
+        <div class="mapwrap">
+            <canvas id="map" aria-label="Sea chart"></canvas>
+            <div id="toasts" class="toasts"></div>
+        </div>
+        <aside class="side">
+            <nav id="tabs" class="tabs">
+                <button type="button" data-act="tab" data-arg="port">Port</button>
+                <button type="button" data-act="tab" data-arg="ship">Ship</button>
+                <button type="button" data-act="tab" data-arg="prices">Prices</button>
+                <button type="button" data-act="tab" data-arg="log">Log</button>
+            </nav>
+            <div id="panel" class="panel"></div>
+        </aside>
+    </main>
+    <div id="tip" class="tip" hidden></div>
+    <div id="modal" class="modal" hidden></div>
+
+    <!-- Plain scripts (no modules) so the game works when index.html is opened straight from disk. -->
+    <script src="js/util.js"></script>
+    <script src="js/mapdata.js"></script>
+    <script src="js/data.js"></script>
+    <script src="js/nav.js"></script>
+    <script src="js/market.js"></script>
+    <script src="js/game.js"></script>
+    <script src="js/sound.js"></script>
+    <script src="js/render.js"></script>
+    <script src="js/ui.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>
